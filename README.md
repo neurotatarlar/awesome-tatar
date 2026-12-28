@@ -19,6 +19,7 @@ A curated list of awesome libraries, resources, services and datasets for Tatar 
   - [Text-to-speech \& speech-to-text models](#text-to-speech--speech-to-text-models)
   - [Language corpus](#language-corpus)
   - [Language analyzers](#language-analyzers)
+  - [Writing tools](#writing-tools)
   - [Volunteer localization projects](#volunteer-localization-projects)
   - [Localization guides](#localization-guides)
 
@@ -87,6 +88,11 @@ A curated list of awesome libraries, resources, services and datasets for Tatar 
 ## Language analyzers
 * [Apertium's language analyzer](https://github.com/apertium/apertium-tat)
 * Turkic Morpheme [portal](http://modmorph.turklang.net/tt/) and [API](http://modmorph.turklang.net/api/?language=16) - Morphological analyzer for Turkic languages, including Tatar.
+
+
+## Writing tools
+* [tatlint](https://github.com/proxima812/tatlint) - Linter for Tatar text: checks vowel harmony, punctuation spacing, plural forms after numerals and mixed Cyrillic/Latin script.
+* [humanize-tt](https://github.com/proxima812/humanize-tt) - Skill for AI agents that rewrites Tatar text so it reads as human-written: removes calques from Russian and chatbot phrasing while keeping meaning and facts.
 
 
 ## Volunteer localization projects
